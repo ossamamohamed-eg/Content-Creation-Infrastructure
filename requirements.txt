@@ -1,0 +1,15 @@
+# الأدوات الأساسية (كلها مجانية ومفتوحة المصدر)
+faster-whisper>=1.0
+rembg>=2.0
+pillow>=10.0
+moviepy>=1.0
+pydub>=0.25
+argostranslate>=1.9
+yt-dlp>=2024.1.0
+auto-editor>=24.0
+
+# اختياري: تعليق صوتي محلي
+# piper-tts
+
+# اختياري: تحسين الصوت
+# deepfilternet

@@ -1,0 +1,26 @@
+# بايثون
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# مخرجات المشاريع
+output/
+work/
+input/
+*.mp4
+*.wav
+*.mp3
+*.srt
+
+# موديلات
+*.onnx
+*.pt
+*.pth
+*.bin
+
+# أسرار ومفاتيح: ممنوع تتكتب هنا أصلاً
+.env
+.env.*
+*.key
+secrets/

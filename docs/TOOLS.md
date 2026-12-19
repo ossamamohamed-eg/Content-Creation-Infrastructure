@@ -9,7 +9,7 @@
 |---|---|---|---|---|
 | Ollama | تشغيل نماذج لغوية على جهازك بأمر واحد، بدون إنترنت وبدون فلوس | MIT | شغال | https://github.com/ollama/ollama |
 | llama.cpp | تشغيل النماذج اللغوية بكفاءة على أي جهاز، حتى من غير كارت شاشة | MIT | شغال | https://github.com/ggml-org/llama.cpp |
-| Open WebUI | واجهة محادثة كاملة زي ChatGPT على النموذج المحلي بتاعك | BSD-3 | شغال | https://github.com/open-webui/open-webui |
+| Open WebUI | واجهة محادثة كاملة زي ChatGPT على النموذج المحلي بتاعك | Open WebUI License (مبني على BSD-3، فيه شرط عن العلامة التجارية) | شغال | https://github.com/open-webui/open-webui |
 | LangChain | ربط النموذج بأدوات وملفات وذاكرة في سكربت واحد | MIT | شغال | https://github.com/langchain-ai/langchain |
 | CrewAI | فريق وكلاء بيدوروا على موضوع ويكتبوا مسودة | MIT | شغال | https://github.com/crewAIInc/crewAI |
 | Crawl4AI | سحب نص أي صفحة ويب نظيف وجاهز للتحليل | Apache-2.0 | شغال | https://github.com/unclecode/crawl4ai |
